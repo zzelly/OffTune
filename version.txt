@@ -19,3 +19,13 @@ note=이름 정리 - 파일 이름은 영어로 개명, 버전은 네 친구가 
 url=https://github.com/zzelly/OffTune/releases/download/kkureumi-v0.5.0/OffTune_Kkureumi_v0.5.0.exe
 sha256=0fea538567ee45fc91b92cad881a27aeda115b285fe6dfe9b53e49015fdf779c
 size=22120960
+
+[Kkureumi3D]
+version=0.5.0
+date=2026-12-21
+note=새 버전 알림 - 새 버전이 나오면 꾸름이 3D가 입체적으로 고민한 뒤 알려 줌, 바꿀지 말지는 내 맘
+note=새 버전 확인 - 못 기다리겠으면 프로그램 정보에서 직접 확인
+note=이름 정리 - 파일 이름은 영어로 개명, 버전은 네 친구가 사이좋게 0.5.0 (막내는 0.1.4 에서 한 번에 점프)
+url=https://github.com/zzelly/OffTune/releases/download/kkureumi3d-v0.5.0/OffTune_Kkureumi3D_v0.5.0.exe
+sha256=12c4e6e66fdfec4a260b728fb5e2c1a0880023f6729ec10400d5fa9f6263e992
+size=13041664
