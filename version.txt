@@ -19,3 +19,20 @@ note=이름 정리 - 파일 이름은 영어로 개명, 버전은 네 친구가 
 url=https://github.com/zzelly/OffTune/releases/download/kkureumi3d-v0.5.0/OffTune_Kkureumi3D_v0.5.0.exe
 sha256=12c4e6e66fdfec4a260b728fb5e2c1a0880023f6729ec10400d5fa9f6263e992
 size=13041664
+
+[Bojagi]
+version=0.1.1
+date=2026-12-23
+note=세 친구 입주 - 담이 · 온이 · 솔이가 바탕화면에 삶, 월세는 안 냄
+note=퇴근 시계 - 퇴근까지 남은 시간을 말풍선으로, 줄어드는 속도는 못 도와줌
+note=따로 또 같이 - 하나만 켜도 되고, 셋을 켜면 자기들끼리 떠듦
+note=알림 분담 - 출퇴근은 담이, 점심 · 날씨 · 물은 온이, 기지개는 솔이
+note=같이 퇴근 - 한 명이 퇴근하면 셋 다 퇴근, 눈치 보는 친구 없음
+note=초과근무 피켓 - 확인할 시각을 직접 들고 서 있음, 못 본 척 금지
+note=근무표 - 당직도 교대도 찍어 두면 알아서 맞춤
+note=점심 뭐 먹지 - 메뉴는 골라 줌, 계산은 본인이
+note=휙 던지기 - 잡아서 뿌리면 화면을 통통 튐, 다치지는 않음
+note=데굴데굴 운동회 - 농구부터 트램펄린까지 아홉 종목, 공은 없고 친구를 던짐
+url=https://github.com/zzelly/OffTune/releases/download/bojagi-v0.1.1/OffTune_Bojagi_v0.1.1.exe
+sha256=63d1818bea228f1e1cd034b97830b1a7163405d2ca711a9e32a8533f4a9dd057
+size=52205568
