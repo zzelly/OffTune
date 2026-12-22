@@ -34,5 +34,5 @@ note=점심 뭐 먹지 - 메뉴는 골라 줌, 계산은 본인이
 note=휙 던지기 - 잡아서 뿌리면 화면을 통통 튐, 다치지는 않음
 note=데굴데굴 운동회 - 농구부터 트램펄린까지 아홉 종목, 공은 없고 친구를 던짐
 url=https://github.com/zzelly/OffTune/releases/download/bojagi-v0.1.2/OffTune_Bojagi_v0.1.2.exe
-sha256=d58ed6fc92faf5026d9d5bee9038a5e0bb2415e1772e152c7393d14b92a034b7
-size=52205568
+sha256=cca7156d509316bf15df6710cbc83bfa30344b55cfcfb34201603fe7d99b1552
+size=52225536
