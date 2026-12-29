@@ -38,7 +38,7 @@ sha256=f4db8f6a1c023d25be69720671bbc713bd0150217d62ef3bc70ef4b40fc05dd2
 size=38126592
 
 [SaengMyeong]
-version=0.1.5
+version=0.1.6
 date=2026-12-29
 note=생이와 명이 - 바탕화면 구석에 둘이 삶, 청주시 공식은 아니고 좋아서 만든 팬메이드
 note=퇴근 시계 - 퇴근까지 남은 시간을 벽 칠판에 적어 둠, 지우개는 없음
@@ -50,6 +50,6 @@ note=날씨 따라 - 비 오면 우산, 추우면 목도리, 밥 먹을 땐 잠�
 note=선물 풀기 - 기념일 · 설 · 추석엔 테이블에 선물, 누를 때마다 조금씩 풀림
 note=포춘쿠키 - 하루에 하나, 나온 글은 코르크판에 꽂아 둠
 note=클래식과 따로 - 클래식 생이명이 설정은 그대로 둠, 끌지 말지는 설치할 때 고름
-url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.5/OffTune_SaengMyeong_v0.1.5_Setup.exe
-sha256=d3562e224f59a9555328204e3594ce8adb593fad8d91e253cc7bd208b874ec80
-size=27951778
+url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.6/OffTune_SaengMyeong_v0.1.6_Setup.exe
+sha256=b30923857e33896af4b686ad699e4642f7a53b0076715e108105c0508d24a464
+size=27954011
