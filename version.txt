@@ -36,3 +36,24 @@ note=데굴데굴 운동회 - 농구부터 트램펄린까지 아홉 종목, 공
 url=https://github.com/zzelly/OffTune/releases/download/bojagi-v0.1.6/OffTune_Bojagi_v0.1.6.exe
 sha256=f4db8f6a1c023d25be69720671bbc713bd0150217d62ef3bc70ef4b40fc05dd2
 size=38126592
+
+[SaengMyeong]
+version=0.1.4
+date=2026-12-29
+note=생이와 명이 - 바탕화면 구석에 둘이 삶, 청주시 공식은 아니고 좋아서 만든 팬메이드
+note=퇴근 시계 - 퇴근까지 남은 시간을 벽 칠판에 적어 둠, 지우개는 없음
+note=떡두와 꾹이 - 말없는 문진과 한 글자만 하는 활자, 회의가 짧아짐
+note=탕비실 - 물컵을 누르면 한 잔 기록, 커피는 물로 안 쳐 줌
+note=화분 키우기 - 물 네 번이면 활짝, 깜빡해도 시들지 않음
+note=화초 관리대장 - 다 키운 화초를 적는 장부, 다섯 가지를 모으면 결재가 남
+note=초과근무 확인 - 정각마다 피켓을 들고 물어봄, 수당은 못 드림
+note=포춘쿠키 - 하루에 하나, 나온 글은 코르크판에 꽂아 둠
+note=데굴데굴 운동회 - 농구부터 트램펄린까지 아홉 종목, 던지는 것은 생이와 명이
+note=물건 던지기 - 테이블 물건을 던지면 떡두가 물어 옴, 가끔 다른 것을
+note=숨은 꾹이 - 하루 한 번 탕비실에 숨음, 찾아도 상품은 없음
+note=기념 사진 - 화초를 많이 키우면 둘이 같이 찍음, 꽃은 가운데
+note=의견 보내기 - 누르면 메일 주소가 복사됨, 답장은 퇴근하고
+note=클래식과 따로 - 클래식 생이명이 설정은 그대로 둠, 끌지 말지는 설치할 때 고름
+url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.4/OffTune_SaengMyeong_v0.1.4_Setup.exe
+sha256=87a243139aec93425201fa4baf73c830309b5689fd87d0798ebcff5b1c0650bd
+size=26156474
