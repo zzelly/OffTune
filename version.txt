@@ -38,8 +38,9 @@ sha256=f4db8f6a1c023d25be69720671bbc713bd0150217d62ef3bc70ef4b40fc05dd2
 size=38126592
 
 [SaengMyeong]
-version=0.1.8
+version=0.1.9
 date=2026-12-30
+note=업데이트 - 점심때 알아서 갈아입음, 택배 상자는 떡두가 지킴
 note=떡두 새 동작 - 서른 가지 늘어남, 월요일 아침엔 배로 다님
 note=던진 물건 정리 - 떡두가 물고 밀고 이고 감, 다섯 번 연달아 시키면 3분 쉼
 note=공놀이 - 떡두가 비치볼을 머리로 받음, 시킨 사람은 없음
@@ -53,6 +54,6 @@ note=초과근무 확인 - 정각마다 피켓을 들고 물어봄, 수당은 �
 note=날씨 따라 - 비 오면 우산, 추우면 목도리, 밥 먹을 땐 잠깐 벗음
 note=선물 풀기 - 기념일 · 설 · 추석엔 테이블에 선물, 누를 때마다 조금씩 풀림
 note=포춘쿠키 - 하루에 하나, 나온 글은 코르크판에 꽂아 둠
-url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.8/OffTune_SaengMyeong_v0.1.8_Setup.exe
-sha256=a345650b42227b261c8e461ad566b7307ad71cf51bb7d1cd2f817b02c4edd31c
-size=30092511
+url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.9/OffTune_SaengMyeong_v0.1.9_Setup.exe
+sha256=3c97e28f011d4d9aad00d9c90c1c17f0b9e7378b6d3e1d54360258515c4a079d
+size=34795686
