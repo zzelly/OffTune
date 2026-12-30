@@ -38,8 +38,9 @@ sha256=f4db8f6a1c023d25be69720671bbc713bd0150217d62ef3bc70ef4b40fc05dd2
 size=38126592
 
 [SaengMyeong]
-version=0.1.9
+version=0.1.10
 date=2026-12-30
+note=라면 콕이 - 유통기한 2년 지난 컵라면에서 나옴, 점심엔 쉼표가 되고 퇴근엔 마침표가 됨
 note=업데이트 - 점심때 알아서 갈아입음, 택배 상자는 떡두가 지킴
 note=떡두 새 동작 - 서른 가지 늘어남, 월요일 아침엔 배로 다님
 note=던진 물건 정리 - 떡두가 물고 밀고 이고 감, 다섯 번 연달아 시키면 3분 쉼
@@ -54,6 +55,6 @@ note=초과근무 확인 - 정각마다 피켓을 들고 물어봄, 수당은 �
 note=날씨 따라 - 비 오면 우산, 추우면 목도리, 밥 먹을 땐 잠깐 벗음
 note=선물 풀기 - 기념일 · 설 · 추석엔 테이블에 선물, 누를 때마다 조금씩 풀림
 note=포춘쿠키 - 하루에 하나, 나온 글은 코르크판에 꽂아 둠
-url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.9/OffTune_SaengMyeong_v0.1.9_Setup.exe
-sha256=3c97e28f011d4d9aad00d9c90c1c17f0b9e7378b6d3e1d54360258515c4a079d
-size=34795686
+url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.10/OffTune_SaengMyeong_v0.1.10_Setup.exe
+sha256=9a5cc3ee9a4d34b732e7a67b7e5782a8e4a91d5fb7701f00e796e9b2e26263db
+size=37856663
