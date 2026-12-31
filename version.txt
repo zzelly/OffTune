@@ -38,7 +38,7 @@ sha256=f4db8f6a1c023d25be69720671bbc713bd0150217d62ef3bc70ef4b40fc05dd2
 size=38126592
 
 [SaengMyeong]
-version=0.1.14
+version=0.1.15
 date=2026-12-31
 note=첫 공개 - 업무표 맨 끝 줄 "기타" 담당, 기타사항과 직원들이 바탕화면에 발령받았어요
 note=퇴근 시간 - 출근 · 퇴근 시각을 알려 주면 남은 시간을 칠판에, 퇴근 무렵엔 둘이 먼저 챙겨요
@@ -48,6 +48,6 @@ note=파일철 - 본부 공문 · 자체 평가서 · 업무 일지 · 근무 �
 note=콕이 나들이 - 하루 세 번 바탕화면으로 산책, 끌어내고 던지고 컵에 쏙
 note=만지기 - 누르고 쓰다듬고 끌어다 놓기, 놓은 자리가 내 자리
 note=데굴데굴 운동회 - 생이나 명이를 던지는 체육 행사
-url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.14/OffTune_SaengMyeong_v0.1.14_Setup.exe
-sha256=f88b827a7671c7da7a705648ba9d2bde6f447f4db62d7bdc0e826b9b065836df
-size=33403233
+url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.15/OffTune_SaengMyeong_v0.1.15_Setup.exe
+sha256=770bb6947960ae141354de2f01cf30baed52b967b247b3c3d876bc7d3c42bc8e
+size=33204247
