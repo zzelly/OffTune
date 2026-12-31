@@ -38,18 +38,11 @@ sha256=f4db8f6a1c023d25be69720671bbc713bd0150217d62ef3bc70ef4b40fc05dd2
 size=38126592
 
 [SaengMyeong]
-version=0.1.12
+version=0.1.13
 date=2026-12-31
-note=콕이 나들이 - 하루 세 번 탕비실 밖 바탕화면으로 산책, 컵이 빈 사이 뚜껑은 닫아 둠
-note=콕이 손맛 - 끌어내고 던지고 컵에 쏙, 집어 들면 대롱대롱
-note=셋이 함께 - 떡두 머리 위 가발, 꾹이와 삼층탑, 떡두 하품에 날아가기, 떨어지는 꾹이 받아 주기
-note=파일철 - 서랍 2단이 서류철 한 권이 됨, 공문 · 평가서 · 업무 일지 · 근무 요약 · 포춘쿠키 · 일기를 견출지로 넘겨 봄
-note=더 가벼워짐 - 받는 파일이 6MB쯤 줄었음, 그림은 그대로
-note=3단 서랍장 - 탕비실 테이블 밑에 들임, 화초대장 · 파일철 · 간식이 한 칸씩, 월요일마다 모양이 바뀜
-note=벽시계 - 누르면 타이머 · 집중 · 알람을 한곳에서, 알람은 창 안에서 바로 맞춤
-note=할 일 포스트잇 - 오늘 꼭 할 것은 칠판 귀퉁이에 붙여 둠
-note=다시 누르면 닫힘 - 서랍 · 포스트잇 · 시계 모두
-note=꾹이 - 머리 글자가 오래된 활자처럼 도드라짐, 조금 닳은 것은 일부러
-url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.12/OffTune_SaengMyeong_v0.1.12_Setup.exe
-sha256=94a27ce0e539ea664b7b2ef1e84655167a5d2e9951bcb61b1dda85c0bd9ba557
-size=33402936
+note=진짜 공문처럼 - 본부 공문 · 자체 평가서가 시청 공문 모양으로, 맨 위 구호 · 기관 마크 · 결재 줄 · 겹쳐 찍힌 도장까지
+note=칼퇴 특례시 - 공문 머리 구호는 "칼퇴 특례시 지정, 89만 직원 모두의 염원입니다."
+note=가이드 새로 - 콕이, 탕비실 물건(벽시계 · 포스트잇 · 서랍장 · 파일철), 메뉴, 자주 묻는 것
+url=https://github.com/zzelly/OffTune/releases/download/saengmyeong-v0.1.13/OffTune_SaengMyeong_v0.1.13_Setup.exe
+sha256=d678b0473347cb52d70f30e02b652b8423aa51205aa7907db27962cb2f2d5718
+size=33405009
